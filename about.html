@@ -1,23 +1,100 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>About - Research Blog</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Dr. Rajesh Das</title>
   <link rel="stylesheet" type="text/css" href="styles.css">
 </head>
 <body>
-  <header>
-    <!-- Header content -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">RD</span><span>Dr. Rajesh Das</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Profile</a>
+        <a class="active" href="about.html">About</a>
+        <a href="blog.html">Research</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section>
-      <h2>About</h2>
-      <p>Write about yourself and your research background here.</p>
+    <section class="page-hero">
+      <p class="eyebrow">Professional profile</p>
+      <h1>About Dr. Rajesh Das</h1>
+    </section>
+    <section class="content-panel">
+      <div class="content-grid">
+        <div>
+          <h2>Scientific focus</h2>
+          <p>I am a bioinformatician currently working as a Senior Project Scientist at ICGEB, New Delhi. I completed my PhD in Bioinformatics at Pondicherry University.</p>
+          <p>My work spans transcriptomics, including bulk and single-cell RNA sequencing, along with miRNA-seq analysis, machine learning, and network biology.</p>
+        </div>
+        <div>
+          <h2>Technical interests</h2>
+          <p>I develop computational approaches that help translate complex biological data into reliable, interpretable results.</p>
+          <div class="pill-list">
+            <span class="pill">Bulk RNA-seq</span>
+            <span class="pill">scRNA-seq</span>
+            <span class="pill">miRNA-seq</span>
+            <span class="pill">Machine Learning</span>
+            <span class="pill">Network Biology</span>
+            <span class="pill">Tool Development</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="content-panel skills-panel" aria-labelledby="skills-title">
+      <p class="eyebrow">Tools &amp; technologies</p>
+      <h2 id="skills-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-tile">
+          <span class="skill-icon"><img src="https://cdn.simpleicons.org/linux" alt=""></span>
+          <span>Linux</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon"><img src="https://cdn.simpleicons.org/anaconda" alt=""></span>
+          <span>Anaconda</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon"><img src="https://cdn.simpleicons.org/python" alt=""></span>
+          <span>Python</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon"><img src="https://cdn.simpleicons.org/r" alt=""></span>
+          <span>R</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon"><img src="https://cdn.simpleicons.org/pandas" alt=""></span>
+          <span>pandas</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt=""></span>
+          <span>Matplotlib</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon skill-monogram skill-seurat">S5</span>
+          <span>Seurat 5</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon skill-monogram skill-ggplot"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 32V8M7 32h27" /><path d="M11 26l6-7 5 4 9-12" /><circle cx="11" cy="26" r="2" /><circle cx="17" cy="19" r="2" /><circle cx="22" cy="23" r="2" /><circle cx="31" cy="11" r="2" /></svg></span>
+          <span>ggplot2</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon"><img src="https://cdn.simpleicons.org/tidyverse" alt=""></span>
+          <span>tidyverse</span>
+        </div>
+        <div class="skill-tile">
+          <span class="skill-icon skill-monogram skill-illustrator">Ai</span>
+          <span>Adobe Illustrator</span>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer>
-    <!-- Footer content -->
+    <div class="footer-inner"><p>&copy; 2027 Dr. Rajesh Das</p><p>Bioinformatics &amp; Computational Biology</p></div>
   </footer>
 </body>
 </html>

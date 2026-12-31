@@ -1,35 +1,206 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Blog - Research Blog</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | Dr. Rajesh Das</title>
   <link rel="stylesheet" type="text/css" href="styles.css">
 </head>
 <body>
-  <header>
-    <!-- Header content -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">RD</span><span>Dr. Rajesh Das</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Profile</a>
+        <a href="about.html">About</a>
+        <a class="active" href="blog.html">Research</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section>
-      <h2>Blog</h2>
-      <article>
-        <h3>Post Title</h3>
-        <p>Post content goes here.</p>
-        <a href="blog-post.html">Read more</a>
-      </article>
+    <section class="page-hero">
+      <p class="eyebrow">Research portfolio</p>
+    </section>
+    <nav class="section-nav" aria-label="Research page sections">
+      <a class="section-link" href="#research-areas">Research areas</a>
+      <a class="section-link" href="#research-profiles">Research profiles</a>
+      <a class="section-link" href="#journal-articles">Journal articles</a>
+      <a class="section-link" href="#book-chapters">Book chapters</a>
+    </nav>
+    <section class="content-panel" id="research-areas">
+      <h2>Research areas</h2>
+      <div class="research-status">
+        <div><strong>Transcriptomics</strong><span>Bulk and single-cell RNA-seq</span></div>
+        <div><strong>Machine Learning</strong><span>ML and network biology</span></div>
+        <div><strong>Drug discovery</strong><span>SARS-CoV-2 bioactivity prediction</span></div>
+      </div>
+    </section>
+    <section class="content-panel social-panel" id="research-profiles" aria-labelledby="profiles-title">
+      <p class="eyebrow">Find my work</p>
+      <h2 id="profiles-title">Research profiles</h2>
+      <div class="social-links">
+        <a class="social-link" href="https://sciprofiles.com/profile/rajeshdas" target="_blank" rel="noopener noreferrer" aria-label="SciProfiles (edit profile link)">
+          <span class="profile-mark sciprofiles-mark" aria-hidden="true">SP</span>
+          <span>SciProfiles</span>
+        </a>
+        <a class="social-link" href="https://orcid.org/0000-0003-1955-767X" target="_blank" rel="noopener noreferrer" aria-label="ORCID (edit profile link)">
+          <img src="https://cdn.simpleicons.org/orcid" alt="">
+          <span>ORCID</span>
+        </a>
+        <a class="social-link" href="https://www.scopus.com/authid/detail.uri?authorId=57772641700" target="_blank" rel="noopener noreferrer" aria-label="Scopus (edit profile link)">
+          <img src="https://cdn.simpleicons.org/scopus" alt="">
+          <span>Scopus</span>
+        </a>
+        <a class="social-link" href="https://scholar.google.com/citations?user=KAY6oX0AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar (edit profile link)">
+          <img src="https://cdn.simpleicons.org/googlescholar" alt="">
+          <span>Google Scholar</span>
+        </a>
+        <a class="social-link" href="https://github.com/optimalboar576" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <img src="https://cdn.simpleicons.org/github" alt="">
+          <span>GitHub</span>
+        </a>
+      </div>
+    </section>
 
-      <article>
-        <h3>Post Title</h3>
-        <p>Post content goes here.</p>
-        <a href="blog-post.html">Read more</a>
-      </article>
+    <section class="content-panel publications" id="journal-articles" aria-labelledby="publications-title">
+      <div class="publication-heading">
+        <div>
+          <p class="eyebrow">Journal articles</p>
+          <h2 id="publications-title">11 research publications</h2>
+        </div>
+      </div>
+      <div class="publication-list">
+        <article class="publication">
+          <span class="publication-year">2026</span>
+          <div>
+            <h3>In silico integration of pan-cancer transcriptomics and curated blood-urine secretome data using explainable machine learning identifies APOF, C9, HP, and OIT3 as biomarker candidates for liver cancer</h3>
+            <p>Paul D, Sinnarasan VSP, <strong>Das R</strong>, Sheikh MMR, Manickannan S, Venkatesan A. <em>In Silico Research in Biomedicine</em>. DOI: <a href="https://doi.org/10.1016/j.insi.2026.100613" target="_blank" rel="noopener">10.1016/j.insi.2026.100613</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2026</span>
+          <div>
+            <h3>Cross-Cohort Computational Inference of miRNA-mRNA Regulatory Programs from scRNA-seq in Convalescent Monocytes Associated with Prior COVID-19 Severity</h3>
+            <p><strong>Das R</strong>, Sinnarasan VSP, Paul D, Sheikh MMR, Manickannan S, Venkatesan A. <em>COVID</em>. DOI: <a href="https://doi.org/10.3390/covid6080150" target="_blank" rel="noopener">10.3390/covid6080150</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2026</span>
+          <div>
+            <h3>CoviPredX: AI-driven bioactivity prediction for small molecule therapeutics against SARS-CoV-2</h3>
+            <p><strong>Das R</strong>, Sinnarasan VSP, Paul D, Sheikh MMR, Venkatesan A. <em>Computational Biology and Chemistry</em>. DOI: <a href="https://doi.org/10.1016/j.compbiolchem.2026.109167" target="_blank" rel="noopener">10.1016/j.compbiolchem.2026.109167</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2026</span>
+          <div>
+            <h3>UriPred: Machine Learning Prediction of Urinary Proteins and Identification of Biomarkers for Liver Cancer</h3>
+            <p>Paul D, Sinnarasan VSP, <strong>Das R</strong>, Sheikh MMR, Manickannan S, Venkatesan A. <em>Computational Biology and Chemistry</em>. DOI: <a href="https://doi.org/10.1016/j.compbiolchem.2026.108946" target="_blank" rel="noopener">10.1016/j.compbiolchem.2026.108946</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2025</span>
+          <div>
+            <h3>Machine learning, bioinformatics and scRNA-seq analysis of hub genes for co-diagnosis of COVID-19 and systemic lupus erythematosus</h3>
+            <p><strong>Das R</strong>, Das K, Sinnarasan VSP, Paul D, Sheikh MMR, Venkatesan A. <em>In Silico Research in Biomedicine</em>. DOI: <a href="https://doi.org/10.1016/j.insi.2025.100075" target="_blank" rel="noopener">10.1016/j.insi.2025.100075</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2025</span>
+          <div>
+            <h3>Identification of miRNA-mRNA Co-expression by network analysis in dengue virus infection</h3>
+            <p><strong>Das R</strong>, Selvam S, Sinnarasan VSP, Paul D, Sheikh MMR, Venkatesan A. <em>VirusDisease</em>. DOI: <a href="https://doi.org/10.1007/s13337-025-00915-z" target="_blank" rel="noopener">10.1007/s13337-025-00915-z</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2024</span>
+          <div>
+            <h3>Machine learning approach to predict blood-secretory proteins and potential biomarkers for liver cancer using omics data</h3>
+            <p>Paul D, Sinnarasan VSP, <strong>Das R</strong>, Sheikh MMR, Venkatesan A. <em>Journal of Proteomics</em>. DOI: <a href="https://doi.org/10.1016/j.jprot.2024.105298" target="_blank" rel="noopener">10.1016/j.jprot.2024.105298</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2023</span>
+          <div>
+            <h3>A Machine Learning Approach to Identify Potential miRNA-Gene Regulatory Network Contributing to the Pathogenesis of SARS-CoV-2 Infection</h3>
+            <p><strong>Das R</strong>, Sinnarasan VSP, Paul D, Venkatesan A. <em>Biochemical Genetics</em>. DOI: <a href="https://doi.org/10.1007/s10528-023-10458-x" target="_blank" rel="noopener">10.1007/s10528-023-10458-x</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2023</span>
+          <div>
+            <h3>Gastric Cancer Biomarker Candidates Identified by Machine Learning and Integrative Bioinformatics: Toward Personalized Medicine</h3>
+            <p>Sinnarasan VSP, Paul D, <strong>Das R</strong>, Venkatesan A. <em>OMICS: A Journal of Integrative Biology</em>. DOI: <a href="https://doi.org/10.1089/omi.2023.0015" target="_blank" rel="noopener">10.1089/omi.2023.0015</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2023</span>
+          <div>
+            <h3>The SARS-CoV-2 Seroprevalence among Oncology Patients</h3>
+            <p>Kgatle M, <strong>Das R</strong>, Lawal I, Boshomane T, Mokoala K, Venkatesan A, et al. <em>Journal of Clinical Medicine</em>, 12(2). DOI: <a href="https://doi.org/10.3390/jcm12020529" target="_blank" rel="noopener">10.3390/jcm12020529</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2022</span>
+          <div>
+            <h3>Identification of novel lncRNA by reanalysis of RNA-seq data in Zika Virus Infected hiNPCs</h3>
+            <p>Venkatesan A, Barik A, Paul D, Muthaiyan M, <strong>Das R</strong>. <em>VirusDisease</em>, 33(2), 185-193. DOI: <a href="https://doi.org/10.1007/s13337-022-00771-1" target="_blank" rel="noopener">10.1007/s13337-022-00771-1</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-      <!-- Add more articles for your blog posts -->
+    <section class="content-panel publications" id="book-chapters" aria-labelledby="chapters-title">
+      <div class="publication-heading">
+        <div>
+          <p class="eyebrow">Book chapters</p>
+          <h2 id="chapters-title">5 chapters</h2>
+        </div>
+      </div>
+      <div class="publication-list">
+        <article class="publication">
+          <span class="publication-year">2026</span>
+          <div>
+            <h3>Long Non-coding RNAs in Infectious Diseases</h3>
+            <p><strong>Das R</strong>, Sheikh MMR, Sinnarasan VSP, Paul D, Venkatesan A. In: Vaschetto LM, <em>Long Non-Coding RNAs, Human Health, and Diseases</em>. Springer, Cham. DOI: <a href="https://doi.org/10.1007/978-3-032-19668-2_11" target="_blank" rel="noopener">10.1007/978-3-032-19668-2_11</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2026</span>
+          <div>
+            <h3>Rise of machine learning applications in diagnosis and prognosis of gastric cancer: Imaging and omics data</h3>
+            <p>Sinnarasan VSP, Paul D, <strong>Das R</strong>, Sheikh MMR, Venkatesan A. In: Nagaraju GP, Amouda V, Dinakara Rao, <em>Artificial Intelligence in Gastrointestinal Cancers</em>. Academic Press, pp. 41-60. DOI: <a href="https://doi.org/10.1016/B978-0-443-44121-9.00008-1" target="_blank" rel="noopener">10.1016/B978-0-443-44121-9.00008-1</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2026</span>
+          <div>
+            <h3>Identification of diagnostic transcriptome regulatory network for prediction of early-onset Gastric Cancer using integrated bioinformatics analysis</h3>
+            <p>Sinnarasan VSP, Paul D, <strong>Das R</strong>, Sheikh MMR, Venkatesan A. In: Nagaraju GP, Amouda V, Dinakara Rao, <em>Artificial Intelligence in Gastrointestinal Cancers</em>. Academic Press, pp. 121-140. DOI: <a href="https://doi.org/10.1016/B978-0-443-44121-9.00016-0" target="_blank" rel="noopener">10.1016/B978-0-443-44121-9.00016-0</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2023</span>
+          <div>
+            <h3>Study on biomarkers in endometrial cancer using transcriptome data: A machine learning approach</h3>
+            <p>Sinnarasan VSP, Paul D, <strong>Das R</strong>, Ampasala DR, Venkatesan A. <em>Computational Methods in Drug Discovery and Repurposing for Cancer Therapy</em>. DOI: <a href="https://doi.org/10.1016/B978-0-443-15280-1.00019-4" target="_blank" rel="noopener">10.1016/B978-0-443-15280-1.00019-4</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <span class="publication-year">2023</span>
+          <div>
+            <h3>Role of human body fluid biomarkers in liver cancer: A systematic review</h3>
+            <p>Paul D, Sinnarasan VSP, <strong>Das R</strong>, Ampasala DR, Venkatesan A. <em>Computational Methods in Drug Discovery and Repurposing for Cancer Therapy</em>. DOI: <a href="https://doi.org/10.1016/B978-0-443-15280-1.00001-7" target="_blank" rel="noopener">10.1016/B978-0-443-15280-1.00001-7</a></p>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
 
   <footer>
-    <!-- Footer content -->
+    <div class="footer-inner"><p>&copy; 2027 Dr. Rajesh Das</p><p>Bioinformatics &amp; Computational Biology</p></div>
   </footer>
 </body>
 </html>

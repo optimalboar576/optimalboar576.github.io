@@ -1,48 +1,148 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Research Blog</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional profile of Dr. Rajesh Das, bioinformatics and genomics researcher.">
+  <title>Dr. Rajesh Das | Bioinformatics Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" type="text/css" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Research Blog</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Dr. Rajesh Das home">
+        <span class="brand-mark">RD</span>
+        <span>Dr. Rajesh Das</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="active" href="index.html">Profile</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Research</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section>
-      <h2>Welcome to my Research Blog!</h2>
-      <p>Introduce yourself and your research interests here.</p>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Bioinformatics &amp; Computational Biology</p>
+        <h1>Turning complex biological data into meaningful insights.</h1>
+        <p class="hero-summary">Senior Project Scientist at ICGEB, New Delhi, specialising in transcriptomics, machine learning, and network biology.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="about.html">Explore my profile</a>
+          <a class="button button-secondary" href="#experience">View experience</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-accent"></div>
+        <img src="photo.png" alt="Portrait of Dr. Rajesh Das" class="profile-photo">
+        <div class="portrait-label">
+          <span class="status-dot"></span>
+          Available for scientific collaboration
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>Latest Blog Posts</h2>
-      <article>
-        <h3>Post Title</h3>
-        <p>Post content goes here.</p>
-        <a href="blog-post.html">Read more</a>
-      </article>
+    <section class="expertise" aria-labelledby="expertise-title">
+      <div class="section-heading">
+        <p class="eyebrow">Core expertise</p>
+        <h2 id="expertise-title">Where computational methods meet biology</h2>
+      </div>
+      <div class="expertise-grid">
+        <article class="expertise-card">
+          <div class="card-number">01</div>
+          <h3>Transcriptomics</h3>
+          <p>Bioinformatics analysis of bulk and single-cell RNA sequencing datasets.</p>
+        </article>
+        <article class="expertise-card">
+          <div class="card-number">02</div>
+          <h3>Machine Learning</h3>
+          <p>Analytical and predictive modelling for biological discovery and classification.</p>
+        </article>
+        <article class="expertise-card">
+          <div class="card-number">03</div>
+          <h3>Network Biology</h3>
+          <p>Integrative approaches to understand biological interactions and pathways.</p>
+        </article>
+        <article class="expertise-card">
+          <div class="card-number">04</div>
+          <h3>Tool Development</h3>
+          <p>Computational solutions for bioactivity and small-molecule prediction.</p>
+        </article>
+      </div>
+    </section>
 
-      <article>
-        <h3>Post Title</h3>
-        <p>Post content goes here.</p>
-        <a href="blog-post.html">Read more</a>
-      </article>
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">Career highlights</p>
+        <h2 id="experience-title">Experience &amp; education</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">Current</span>
+            <span class="timeline-place">ICGEB, New Delhi</span>
+            <span class="timeline-place">(Dec 2026 - Present)</span>
+          </div>
+          <div class="timeline-content">
+            <h3>Senior Project Scientist</h3>
+            <p>Leading and supporting bioinformatics projects across transcriptomic research, including bulk and single-cell RNA sequencing workflows.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">Doctoral</span>
+            <span class="timeline-place">Pondicherry University</span>
+            <span class="timeline-place">(2021 - 2026)</span>
+          </div>
+          <div class="timeline-content">
+            <h3>PhD in Bioinformatics</h3>
+            <p>Research focused on computational approaches in molecular biology and genomics.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">Postgraduate</span>
+            <span class="timeline-place">Pondicherry University</span>
+            <span class="timeline-place">(2018 - 2020)</span>
+          </div>
+          <div class="timeline-content">
+            <h3>MSc in Bioinformatics</h3>
+            <p>Advanced studies in bioinformatics, computational biology and data analysis.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">Undergraduate</span>
+            <span class="timeline-place">Tezpur University</span>
+            <span class="timeline-place">(2015 - 2018)</span>
+          </div>
+          <div class="timeline-content">
+            <h3>BSc in Bioscience &amp; Bioinformatics</h3>
+            <p>Foundational studies in biotechnology and bioinformatics.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-      <!-- Add more articles for your blog posts -->
+    <section class="research-strip" aria-label="Research focus">
+      <div>
+        <p class="eyebrow">Research focus</p>
+        <h2>From sequencing to science.</h2>
+      </div>
+      <p>Experienced in miRNA-seq analysis, machine learning, network biology, transcriptomics and the development of predictive tools for SARS-CoV-2 drug discovery.</p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2023 Your Name. All rights reserved.</p>
+    <div class="footer-inner">
+      <p>&copy; 2027 Dr. Rajesh Das</p>
+      <p>Bioinformatics &amp; Computational Biology</p>
+    </div>
   </footer>
 </body>
 </html>
